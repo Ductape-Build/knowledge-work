@@ -1,0 +1,20 @@
+name: Quarterly upstream review
+on:
+  schedule:
+    - cron: '17 16 5 1,4,7,10 *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Compare only the source material used in this library
+        run: |
+          set -eo pipefail
+          python3 _tools/upstream.py | tee review.txt
+          sed 's/^/    /' review.txt >> "$GITHUB_STEP_SUMMARY"
