@@ -11,7 +11,7 @@
 4. Run `python3 _tools/upstream.py` to compare the reviewed commit with Anthropic main. The quarterly GitHub workflow runs on the fifth of January, April, July and October. It writes a summary to Actions. It never checks out or executes upstream code. Review new, removed and modified files manually. Advance the baseline only after recording decisions and validating any adaptations.
 
 ## Outputs
-Updated skill sources and generated domain indexes. Validation writes the ignored local file `output/check.md`. Upstream reports remain in the terminal or the private Actions run.
+Updated skill sources and generated domain indexes. Validation writes the ignored local file `output/check.md`. Upstream reports remain in the terminal or the public Actions run.
 
 ## Check
 Require a fresh pass and walk one changed task from the root catalog to its supporting references. Check that a client without the named provider has a usable fallback or a clear missing input.

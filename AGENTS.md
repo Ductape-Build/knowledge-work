@@ -1,6 +1,6 @@
 # Knowledge Work
 
-A private library of general business skills. Start at the [task catalog](skills/knowledge-work/SKILL.md). Pick one domain and one task. Use the [operating rules](_shared/OPERATING.md) before acting. Organization-specific workflows take precedence.
+A portable library of general business skills. Start at the [task catalog](skills/knowledge-work/SKILL.md). Pick one domain and one task. Use the [operating rules](_shared/OPERATING.md) before acting. Organization-specific workflows take precedence.
 
 | Need | Read |
 | --- | --- |
